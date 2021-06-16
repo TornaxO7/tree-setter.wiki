@@ -20,7 +20,7 @@ tree-setter
 
 The interesting directory is `tree-setter/queries` which includes all queries
 for their appropriate language. Each directory (for the language) has a
-`tsetter.scm` file. They *have* to be named as that since the lua code assumes
+`tsetter.scm` file. They *have* to be named as that since `tree-setter` assumes
 that the files are names like that! To sum it up:
 
 1. Look if a directory with the language name exists or not
