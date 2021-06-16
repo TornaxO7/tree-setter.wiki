@@ -25,8 +25,10 @@ that the files are names like that! To sum it up:
 
 1. Look if a directory with the language name exists or not
     - If yes => Navigate into it
-    - Otherwise => Create and navigate into it!
-2. Create the `tsetter.scm` file in this directory.
+    - Otherwise => Create it
+2. Look if there's already a `tsetter.scm` file
+    - If yes => Open it in ~~your favourite editor~~ neovim!
+    - Otherwise => Create it!
 
 # Writing queries
 ## Crash-Course
