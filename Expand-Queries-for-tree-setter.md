@@ -115,7 +115,7 @@ after `test()` if you would hit the enter key now! This is not what we want! So
 `tree-setter` should skip this part, that's the usage of this `@skip`.
 
 Now you should be able to write some queries for your language now! :)
-Please follow the code-style-rules to make it better to maintain and better to
+Please follow the [query-code-styles](https://github.com/TornaxO7/tree-setter/blob/master/CONTRIBUTING.md#query-code-style) to make it better to maintain and better to
 understand before creating a pull request ;)
 
 ## Special cases
